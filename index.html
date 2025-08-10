@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contactos MA — EE & TASK</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <style>
+    /* Minimal reset */
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji","Segoe UI Emoji"; background:#0b1020; color:#e5e7eb; }
+    a { color: inherit; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <script>window.__CONTACTS__ = [
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "10:44:27 TASK Lester González Avilés Salón",
+    "salon": "32",
+    "email": "gonzalez.mayacad@gmail.com",
+    "estudiantes": "Trabajo con Alejandro"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "11:23:30 Educación Especial Janeliz Acosta Sepulveda Salón",
+    "salon": "25",
+    "email": "acosta.mayacad@gmail.com",
+    "estudiantes": "Stella Soto Irizarry"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "11:52:30 Educación Especial Naomi Martell Salón",
+    "salon": "11",
+    "email": "martell.mayacad@gmail.com",
+    "estudiantes": "Alejandro G. Santos, Luis A. Rodríguez, Oxden Yace y Felipe Soto."
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "12:44:50 Educación Especial Jayna Cruz Salón",
+    "salon": "4",
+    "email": "cruzj.mayacad@gmail.com",
+    "estudiantes": "Franko J. Rodriguez Ramirez"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "12:51:24 Educación Especial Sandra Sánchez Santiago Oficina",
+    "salon": "12",
+    "email": "sanchez.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "12:52:52 TASK Alexander Vélez Rubiani",
+    "salon": "M8",
+    "email": "Alvelez.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "12:59:13 TASK Jamirelis Rodríguez",
+    "salon": "38",
+    "email": "rodriguezj.mayacad@gmail.com",
+    "estudiantes": "Génesis, Gabriela, Isabel"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "13:23:03 Educación Especial Coraima González González Salón",
+    "salon": "12",
+    "email": "cgonzalez.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "13:39:51 TASK Luis Cortes",
+    "salon": "9",
+    "email": "Cortesl.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "13:40:33 TASK Jorge L Castillo",
+    "salon": "M10",
+    "email": "castilloj.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "14:05:20 TASK Paola N. Montalvo Barroso Oficina",
+    "salon": "26",
+    "email": "montalvop.mayacad@gmail.com",
+    "estudiantes": "Rubin Estela Vélez"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "15:21:56 TASK Valentín Peláez",
+    "salon": "M4",
+    "email": "Pelaez.mayacad@gmail.com",
+    "estudiantes": "Juan Jomar, EVR"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "15:34:16 TASK Angel Lugo Lugo",
+    "salon": "TASK",
+    "email": "lugoa.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "7/8/2025",
+    "bloque": "Otros",
+    "nombre": "23:32:12 TASK Miguel A. Cruz Torres Salón",
+    "salon": "32 (Tiendita De Lester / Café Derrama'o)",
+    "email": "cruz.mayacad@gmail.com",
+    "estudiantes": "Trabajo con Jeremy y Nelson"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:32:11 TASK Yabdiel R Rivera Berrios",
+    "salon": "M1",
+    "email": "riveray.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:33:33 Educación Especial Roberto Lopez Oficina",
+    "salon": "27",
+    "email": "rlopez.mayacad@gmail.com",
+    "estudiantes": "Vincent Rivera"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:34:52 TASK Fabiola García Rodríguez",
+    "salon": "Salón de Estilismo (no tengo número)",
+    "email": "fgarcia.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:35:48 TASK Krizia Laguerra 23",
+    "salon": "oficina",
+    "email": "laguerra.mayacad@gmail.com",
+    "estudiantes": "WORK"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:35:55 Educación Especial Patricia N. Rivera Salón",
+    "salon": "11",
+    "email": "privera.mayacad@gmail.com",
+    "estudiantes": "Rubin Estela Vélez, Juan Marrero Alameda, Ximena Ruiz Sierra, Ninoshka L. López"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:36:35 TASK Karina L Torres Ortiz Modulo",
+    "salon": "3",
+    "email": "torresk.mayacad@gmail.com",
+    "estudiantes": "Gabriela Perea Rodriguez"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:37:48 TASK Angel Gonzalez",
+    "salon": "M13 creo",
+    "email": "grosado.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:39:14 TASK Claudette M. Rodríguez Sánchez Módulo M5/M6 TASK o salón",
+    "salon": "32",
+    "email": "rodriguez1.mayacad@gmail.com",
+    "estudiantes": "Hasta ahora Felipe Soto (10 & 20 semanas), Ninoshka Lopez y Robinson Alameda"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:39:20 TASK Emmanuel Vigo Task",
+    "salon": "M12",
+    "email": "vigo.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:40:58 Educación Especial Natacha Alequin Montalvo",
+    "salon": "S22",
+    "email": "nalequin.mayacad@gmail.com",
+    "estudiantes": "Ariana, Rychard, Alejandro, Robert, Nelson"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:41:56 Educación Especial Leandra I Santiago Acosta Task",
+    "salon": "03",
+    "email": "Lsantiago.mayacad@gmail.com",
+    "estudiantes": "Ximena Ruiz Sierra"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:47:22 Educación Especial Elizabeth Martínez González oficina",
+    "salon": "23",
+    "email": "emartinez.mayacad@gmail.com",
+    "estudiantes": "No sé aún mis estudiantes"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:52:10 Educación Especial Yoranid Rodriguez Salon",
+    "salon": "11",
+    "email": "yrodriguez.mayacad@hotmail.com",
+    "estudiantes": "Ian Negron, Angelica Nieves, Alejandro Font, Joylail Flores"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "8:54:25 Educación Especial Maryluz Villanueva Oficina",
+    "salon": "12",
+    "email": "Villanueva.mayacad@gmail.com",
+    "estudiantes": "Fernando Perez"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "9:13:19 Educación Especial Christian Alvarez",
+    "salon": "Sinergia",
+    "email": "calvarez.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "9:17:52 Educación Especial Juan F Martinez Nieves Oficina",
+    "salon": "16",
+    "email": "martinezju.mayacad@gmail.com",
+    "estudiantes": "Esteban R Granel Torres"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "9:26:23 Educación Especial Javier Nieves",
+    "salon": "Sinergîa",
+    "email": "Efa.macademy@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "9:30:41 Educación Especial Giselle M. Acevedo Ruiz",
+    "salon": "31",
+    "email": "acevedog.mayacad@gmail.com",
+    "estudiantes": ""
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "9:44:28 Educación Especial Carolyn Torres Rivera Salón",
+    "salon": "11",
+    "email": "Ctorres1.mayacad@gmail.com",
+    "estudiantes": "Andrea Palmer, Sofía González, Jerek Jiménez, Edward Olivencia"
+  },
+  {
+    "fecha": "8/8/2025",
+    "bloque": "Otros",
+    "nombre": "",
+    "salon": "8:39:21 Educación Especial Carolina Alicea N/a",
+    "email": "aliceac.mayacad@gmail.com",
+    "estudiantes": "Angélica"
+  }
+];</script>
+  <script src="app.js"></script>
+</body>
+</html>
